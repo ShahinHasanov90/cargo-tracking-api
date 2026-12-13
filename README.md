@@ -6,12 +6,12 @@
 
 ## Overview
 
-High-performance cargo tracking REST API built with Rust and Actix-web. Tracks shipment status, location updates, customs clearance milestones, and estimated arrival times. Designed for customs logistics and freight forwarding systems. Sub-millisecond response times.
+Cargo tracking REST API built with Rust and Actix-web. Tracks shipment status, location updates, clearance milestones, and estimated arrival times. Designed for logistics and freight forwarding systems.
 
 ## Features
 
 - **Shipment Management** -- Create, retrieve, update, and list cargo shipments
-- **Milestone Tracking** -- Record and query shipment events: departed, arrived, customs hold, cleared, delivered
+- **Milestone Tracking** -- Record and query shipment events: departed, arrived, clearance hold, cleared, delivered
 - **Real-time Status** -- Current location, ETA, and status for any tracked shipment
 - **Flexible Search** -- Filter shipments by origin/destination, carrier, status, or date range
 - **Thread-safe Concurrency** -- In-memory store backed by DashMap for lock-free concurrent access

@@ -9,7 +9,7 @@ use super::milestone::Milestone;
 pub enum ShipmentStatus {
     Created,
     InTransit,
-    CustomsHold,
+    ClearanceHold,
     Cleared,
     Delivered,
     Cancelled,
@@ -20,7 +20,7 @@ impl std::fmt::Display for ShipmentStatus {
         match self {
             ShipmentStatus::Created => write!(f, "created"),
             ShipmentStatus::InTransit => write!(f, "in_transit"),
-            ShipmentStatus::CustomsHold => write!(f, "customs_hold"),
+            ShipmentStatus::ClearanceHold => write!(f, "clearance_hold"),
             ShipmentStatus::Cleared => write!(f, "cleared"),
             ShipmentStatus::Delivered => write!(f, "delivered"),
             ShipmentStatus::Cancelled => write!(f, "cancelled"),

@@ -6,7 +6,7 @@ use serde::{Deserialize, Serialize};
 pub enum EventType {
     Departed,
     Arrived,
-    CustomsHold,
+    ClearanceHold,
     Cleared,
     Delivered,
 }
@@ -16,7 +16,7 @@ impl std::fmt::Display for EventType {
         match self {
             EventType::Departed => write!(f, "departed"),
             EventType::Arrived => write!(f, "arrived"),
-            EventType::CustomsHold => write!(f, "customs_hold"),
+            EventType::ClearanceHold => write!(f, "clearance_hold"),
             EventType::Cleared => write!(f, "cleared"),
             EventType::Delivered => write!(f, "delivered"),
         }

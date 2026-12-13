@@ -36,12 +36,12 @@ fn validate_status_transition(
             ShipmentStatus::Cancelled,
         ],
         ShipmentStatus::InTransit => vec![
-            ShipmentStatus::CustomsHold,
+            ShipmentStatus::ClearanceHold,
             ShipmentStatus::Cleared,
             ShipmentStatus::Delivered,
             ShipmentStatus::Cancelled,
         ],
-        ShipmentStatus::CustomsHold => vec![
+        ShipmentStatus::ClearanceHold => vec![
             ShipmentStatus::Cleared,
             ShipmentStatus::Cancelled,
         ],
